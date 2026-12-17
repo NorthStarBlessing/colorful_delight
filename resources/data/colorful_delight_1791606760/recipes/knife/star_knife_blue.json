@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "minecraft:netherite_upgrade_smithing_template"
+  },
+  "base": {
+    "item": "farmersdelight:diamond_knife"
+  },
+  "addition": {
+    "item": "colorful_delight_1791606760:dyed_nether_star_blue"
+  },
+  "result": {
+    "item": "colorful_delight_1791606760:star_knife_blue"
+  }
+}
