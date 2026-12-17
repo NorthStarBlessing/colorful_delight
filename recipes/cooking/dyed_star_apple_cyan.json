@@ -1,0 +1,29 @@
+{
+  "type": "farmersdelight:cooking",
+  "container": {
+    "item": "minecraft:apple"
+  },
+  "cookingtime": 200,
+  "experience": 1.0,
+  "ingredients": [
+    {
+      "item": "minecraft:golden_apple"
+    },
+    {
+      "item": "colorful_delight_1791606760:dyed_star_shard_cyan"
+    },
+    {
+      "item": "colorful_delight_1791606760:dyed_star_shard_cyan"
+    },
+    {
+      "item": "minecraft:redstone"
+    },
+    {
+      "item": "minecraft:diamond"
+    }
+  ],
+  "recipe_book_tab": "meals",
+  "result": {
+    "item": "colorful_delight_1791606760:dyed_star_apple_cyan"
+  }
+}

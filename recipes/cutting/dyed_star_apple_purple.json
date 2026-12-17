@@ -1,0 +1,17 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "colorful_delight_1791606760:dyed_star_apple_purple"
+    }
+  ],
+  "result": [
+    {
+      "count": 4,
+      "item": "colorful_delight_1791606760:dyed_star_apple_slice_purple"
+    }
+  ],
+  "tool": {
+    "tag": "farmersdelight:tools/knives"
+  }
+}

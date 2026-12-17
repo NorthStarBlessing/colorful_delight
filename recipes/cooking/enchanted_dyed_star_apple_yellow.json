@@ -1,0 +1,32 @@
+{
+  "type": "farmersdelight:cooking",
+  "container": {
+    "item": "minecraft:golden_apple"
+  },
+  "cookingtime": 200,
+  "experience": 1.0,
+  "ingredients": [
+    {
+      "item": "colorful_delight_1791606760:dyed_star_apple_yellow"
+    },
+    {
+      "item": "minecraft:gold_block"
+    },
+    {
+      "item": "minecraft:gold_block"
+    },
+    {
+      "item": "colorful_delight_1791606760:dyed_star_powder_yellow"
+    },
+    {
+      "item": "colorful_delight_1791606760:dyed_star_powder_yellow"
+    },
+    {
+      "item": "colorful_delight_1791606760:dyed_star_water_yellow"
+    }
+  ],
+  "recipe_book_tab": "meals",
+  "result": {
+    "item": "colorful_delight_1791606760:enchanted_dyed_star_apple_yellow"
+  }
+}

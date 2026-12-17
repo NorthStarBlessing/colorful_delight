@@ -1,0 +1,21 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "colorful_delight_1791606760:dyed_nether_star_pink"
+    }
+  ],
+  "result": [
+    {
+      "count": 4,
+      "item": "colorful_delight_1791606760:dyed_star_shard_pink"
+    },
+    {
+      "count": 6,
+      "item": "colorful_delight_1791606760:dyed_star_powder_pink"
+    }
+  ],
+  "tool": {
+    "item": "farmersdelight:diamond_knife"
+  }
+}
