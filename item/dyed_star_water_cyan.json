@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "colorful_delight_1791606760:item/dyed_star_water_cyan"
+  }
+}
